@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="gold-onyx">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sumit Verma (@fx.sum1t) — Independent Trader</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta
+    name="description"
+    content="Portfolio of Sumit Verma (@fx.sum1t) — 21-year-old independent trader with 4 years of experience, B.A. 3rd Year at BSK College, Dhanbad, skilled in MS Word, MS Excel, and Tally."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sumit Verma (@fx.sum1t) — Independent Trader" />
+  <meta
+    property="og:description"
+    content="4 years of trading experience · B.A. 3rd Year, BSK College Dhanbad · MS Word, MS Excel & Tally."
+  />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Sumit Verma (@fx.sum1t) — Independent Trader" />
+  <meta
+    name="twitter:description"
+    content="4 years of trading experience · B.A. 3rd Year, BSK College Dhanbad · MS Word, MS Excel & Tally."
+  />
+  <meta name="theme-color" content="#08080b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      document.documentElement.classList.add("js-ready");
+      const valid = [
+        "gold-onyx",
+        "bloomberg",
+        "quant-blue",
+        "emerald-fx",
+        "crimson-noir",
+        "daylight",
+      ];
+      const saved = localStorage.getItem("fx-sum1t-theme-v2");
+      document.documentElement.setAttribute(
+        "data-theme",
+        valid.includes(saved) ? saved : "gold-onyx"
+      );
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Top Terminal Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Sumit Verma Home">
+        <!-- Custom geometric candlestick brand mark -->
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="22" height="22" fill="none">
+            <line x1="7" y1="7" x2="7" y2="21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            <rect x="4.8" y="12" width="4.4" height="6" rx="1" fill="currentColor" fill-opacity="0.55" />
+            <line x1="14" y1="5" x2="14" y2="22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            <rect x="11.8" y="9" width="4.4" height="8" rx="1" fill="currentColor" fill-opacity="0.82" />
+            <line x1="21" y1="3.5" x2="21" y2="18.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            <rect x="18.8" y="6" width="4.4" height="9" rx="1" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-text">SUMIT VERMA</span>
+          <span class="brand-sub mono">@fx.sum1t</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">Edge</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#desk" class="nav-link">Trading</a>
+        <a href="#calculator" class="nav-link">RR Tool</a>
+        <a href="#journey" class="nav-link">Log</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Multi-Theme Switcher -->
+        <div class="theme-picker" id="theme-picker">
+          <button
+            type="button"
+            class="theme-btn mono"
+            id="theme-menu-btn"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            aria-controls="theme-menu"
+            title="Switch portfolio theme"
+          >
+            <span class="theme-swatch-dot" id="active-theme-dot" aria-hidden="true"></span>
+            <span class="theme-btn-label" id="active-theme-label">Gold Onyx</span>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="m6 9 6 6 6-6"></path>
+            </svg>
+          </button>
+
+          <div class="theme-menu" id="theme-menu" role="menu" aria-label="Choose theme">
+            <div class="theme-menu-title mono">SELECT THEME</div>
+            <button type="button" class="theme-option" role="menuitemradio" data-theme-value="gold-onyx" data-theme-name="Gold Onyx" aria-checked="true">
+              <span class="opt-swatches" aria-hidden="true">
+                <i style="background:#08080b"></i>
+                <i style="background:#f5c15a"></i>
+                <i style="background:#22c55e"></i>
+              </span>
+              <span class="opt-name">Gold Onyx</span>
+              <span class="opt-tag mono">DEFAULT</span>
+            </button>
+            <button type="button" class="theme-option" role="menuitemradio" data-theme-value="bloomberg" data-theme-name="Bloomberg" aria-checked="false">
+              <span class="opt-swatches" aria-hidden="true">
+                <i style="background:#0a0d12"></i>
+                <i style="background:#ff9d00"></i>
+                <i style="background:#00d4ff"></i>
+              </span>
+              <span class="opt-name">Bloomberg Amber</span>
+            </button>
+            <button type="button" class="theme-option" role="menuitemradio" data-theme-value="quant-blue" data-theme-name="Quant Blue" aria-checked="false">
+              <span class="opt-swatches" aria-hidden="true">
+                <i style="background:#060c18"></i>
+                <i style="background:#38bdf8"></i>
+                <i style="background:#2dd4bf"></i>
+              </span>
+              <span class="opt-name">Quant Blue</span>
+            </button>
+            <button type="button" class="theme-option" role="menuitemradio" data-theme-value="emerald-fx" data-theme-name="Emerald FX" aria-checked="false">
+              <span class="opt-swatches" aria-hidden="true">
+                <i style="background:#05080c"></i>
+                <i style="background:#00e08e"></i>
+                <i style="background:#f5b942"></i>
+              </span>
+              <span class="opt-name">Emerald FX</span>
+            </button>
+            <button type="button" class="theme-option" role="menuitemradio" data-theme-value="crimson-noir" data-theme-name="Crimson Noir" aria-checked="false">
+              <span class="opt-swatches" aria-hidden="true">
+                <i style="background:#09090b"></i>
+                <i style="background:#f43f5e"></i>
+                <i style="background:#e2e8f0"></i>
+              </span>
+              <span class="opt-name">Crimson Noir</span>
+            </button>
+            <button type="button" class="theme-option" role="menuitemradio" data-theme-value="daylight" data-theme-name="Daylight" aria-checked="false">
+              <span class="opt-swatches" aria-hidden="true">
+                <i style="background:#f4f6f9;border:1px solid #cbd5e1"></i>
+                <i style="background:#b45309"></i>
+                <i style="background:#059669"></i>
+              </span>
+              <span class="opt-name">Daylight Light</span>
+            </button>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Market-Tape Style Profile Ticker -->
+    <div class="ticker-bar" aria-label="Profile ticker">
+      <div class="ticker-track mono" id="ticker-track">
+        <span><i class="tick-dot accent"></i> TRADER <strong>SUMIT VERMA</strong></span>
+        <span class="tick-sep">│</span>
+        <span><i class="tick-dot bull"></i> EXP <strong>4 YEARS</strong></span>
+        <span class="tick-sep">│</span>
+        <span><i class="tick-dot accent"></i> AGE <strong>21</strong></span>
+        <span class="tick-sep">│</span>
+        <span><i class="tick-dot ice"></i> EDU <strong>B.A. 3RD YEAR</strong></span>
+        <span class="tick-sep">│</span>
+        <span><i class="tick-dot bull"></i> SKILLS <strong>MS WORD · MS EXCEL · TALLY</strong></span>
+        <span class="tick-sep">│</span>
+        <span><i class="tick-dot accent"></i> CAMPUS <strong>BSK COLLEGE, DHANBAD</strong></span>
+        <span class="tick-sep">│</span>
+        <span><i class="tick-dot bull"></i> IG <strong>@FX.SUM1T</strong></span>
+        <span class="tick-sep">│</span>
+        <span><i class="tick-dot ice"></i> BASE <strong>DHANBAD, JHARKHAND</strong></span>
+        <span class="tick-sep">│</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Terminal Section -->
+    <section class="hero">
+      <canvas id="chart-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="terminal-pill mono">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            ACTIVE TRADER · 4 YEARS IN THE MARKETS
+          </div>
+
+          <h1 class="hero-title">
+            <span class="title-line">SUMIT</span>
+            <span class="title-line accent-text">VERMA</span>
+          </h1>
+
+          <p class="hero-role mono">
+            <span class="role-chip">TRADER</span>
+            <span class="role-sep">/</span>
+            <span class="role-chip">EXCEL &amp; TALLY</span>
+            <span class="role-sep">/</span>
+            <span class="role-chip">B.A. 3RD YEAR</span>
+          </p>
+
+          <p class="hero-summary">
+            21-year-old independent trader with <strong>4 years of hands-on market experience</strong>,
+            currently pursuing <strong>B.A. 3rd Year at BSK College, Dhanbad</strong> — backed by
+            practical office and accounting skills in <strong>MS Word, MS Excel, and Tally</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a
+              href="https://www.instagram.com/fx.sum1t/?hl=en#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor"></circle>
+              </svg>
+              <span>Follow @fx.sum1t</span>
+            </a>
+
+            <a
+              href="https://wa.me/919883722060?text=Hi%20Sumit%2C%20I%20saw%20your%20trading%20portfolio%20and%20would%20like%20to%20connect."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span>WhatsApp</span>
+            </a>
+
+            <a href="#contact" class="btn btn-ghost">Direct Contact →</a>
+          </div>
+
+          <div class="quick-links mono">
+            <a href="tel:+919883722060" class="quick-link">
+              <span class="q-label">TEL</span> +91 9883722060
+            </a>
+            <a href="mailto:sm4583797@gmail.com" class="quick-link">
+              <span class="q-label">MAIL</span> sm4583797@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <!-- Right HUD Trader Dossier Card (Custom Breakout Chart Visual) -->
+        <aside class="dossier-card reveal" aria-label="Trader profile card">
+          <div class="dossier-chrome mono">
+            <div class="chrome-dots" aria-hidden="true">
+              <span class="dot-red"></span>
+              <span class="dot-gold"></span>
+              <span class="dot-green"></span>
+            </div>
+            <span class="chrome-title">DESK // FX.SUM1T</span>
+            <span class="chrome-live"><i class="pulse-dot sm"></i> LIVE</span>
+          </div>
+
+          <div class="dossier-chart-stage" role="img" aria-label="Stylized trading candlestick breakout chart visual">
+            <span class="hud-corner tl" aria-hidden="true"></span>
+            <span class="hud-corner tr" aria-hidden="true"></span>
+            <span class="hud-corner bl" aria-hidden="true"></span>
+            <span class="hud-corner br" aria-hidden="true"></span>
+
+            <div class="stage-overlay mono">
+              <span class="stage-chip">FX.SUM1T · TERMINAL</span>
+              <span class="stage-chip muted">VISUAL ONLY</span>
+            </div>
+
+            <!-- Replace the SVG below with <img src="assets/sumit.jpg" alt="Sumit Verma" class="avatar-img" /> if you want a photo here -->
+            <svg class="dossier-svg" viewBox="0 0 360 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.34" />
+                  <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+                </linearGradient>
+                <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="var(--bull)" />
+                  <stop offset="100%" stop-color="var(--accent)" />
+                </linearGradient>
+              </defs>
+
+              <!-- Grid lines -->
+              <g stroke="var(--border)" stroke-width="1" opacity="0.7">
+                <line x1="0" y1="45" x2="360" y2="45" />
+                <line x1="0" y1="88" x2="360" y2="88" />
+                <line x1="0" y1="132" x2="360" y2="132" />
+                <line x1="90" y1="0" x2="90" y2="190" />
+                <line x1="180" y1="0" x2="180" y2="190" />
+                <line x1="270" y1="0" x2="270" y2="190" />
+              </g>
+
+              <!-- Support / Resistance zone -->
+              <rect x="0" y="96" width="360" height="16" fill="var(--accent)" fill-opacity="0.08" />
+              <line x1="0" y1="104" x2="360" y2="104" stroke="var(--accent)" stroke-opacity="0.45" stroke-dasharray="5 5" stroke-width="1" />
+
+              <!-- Subtle volume histogram -->
+              <g opacity="0.28">
+                <rect x="20" y="166" width="9" height="24" fill="var(--bull)" rx="1" />
+                <rect x="44" y="172" width="9" height="18" fill="var(--bear)" rx="1" />
+                <rect x="68" y="162" width="9" height="28" fill="var(--bull)" rx="1" />
+                <rect x="92" y="168" width="9" height="22" fill="var(--bear)" rx="1" />
+                <rect x="116" y="156" width="9" height="34" fill="var(--bull)" rx="1" />
+                <rect x="140" y="170" width="9" height="20" fill="var(--bear)" rx="1" />
+                <rect x="164" y="152" width="9" height="38" fill="var(--bull)" rx="1" />
+                <rect x="188" y="160" width="9" height="30" fill="var(--bull)" rx="1" />
+                <rect x="212" y="167" width="9" height="23" fill="var(--bear)" rx="1" />
+                <rect x="236" y="148" width="9" height="42" fill="var(--bull)" rx="1" />
+                <rect x="260" y="155" width="9" height="35" fill="var(--bull)" rx="1" />
+                <rect x="284" y="164" width="9" height="26" fill="var(--bear)" rx="1" />
+                <rect x="308" y="140" width="9" height="50" fill="var(--accent)" rx="1" />
+                <rect x="332" y="146" width="9" height="44" fill="var(--bull)" rx="1" />
+              </g>
+
+              <!-- Glowing trend area & line -->
+              <path
+                d="M12,150 L48,136 L72,142 L120,118 L144,126 L192,98 L216,108 L264,74 L288,82 L336,42 L360,48 L360,190 L12,190 Z"
+                fill="url(#areaGrad)"
+              />
+              <polyline
+                points="12,150 48,136 72,142 120,118 144,126 192,98 216,108 264,74 288,82 336,42 360,48"
+                fill="none"
+                stroke="url(#lineGrad)"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+
+              <!-- Candlesticks -->
+              <g stroke-width="1.6" stroke-linecap="round">
+                <!-- Bullish -->
+                <line x1="24" y1="126" x2="24" y2="156" stroke="var(--bull)" />
+                <rect x="19" y="133" width="10" height="16" rx="1.5" fill="var(--bull)" />
+                <!-- Bearish -->
+                <line x1="48" y1="128" x2="48" y2="150" stroke="var(--bear)" />
+                <rect x="43" y="133" width="10" height="11" rx="1.5" fill="var(--bear)" />
+                <!-- Bullish -->
+                <line x1="72" y1="118" x2="72" y2="148" stroke="var(--bull)" />
+                <rect x="67" y="124" width="10" height="17" rx="1.5" fill="var(--bull)" />
+                <!-- Bearish -->
+                <line x1="96" y1="120" x2="96" y2="138" stroke="var(--bear)" />
+                <rect x="91" y="124" width="10" height="9" rx="1.5" fill="var(--bear)" />
+                <!-- Bullish -->
+                <line x1="120" y1="100" x2="120" y2="134" stroke="var(--bull)" />
+                <rect x="115" y="106" width="10" height="22" rx="1.5" fill="var(--bull)" />
+                <!-- Bearish -->
+                <line x1="144" y1="102" x2="144" y2="128" stroke="var(--bear)" />
+                <rect x="139" y="107" width="10" height="14" rx="1.5" fill="var(--bear)" />
+                <!-- Bullish -->
+                <line x1="168" y1="88" x2="168" y2="124" stroke="var(--bull)" />
+                <rect x="163" y="96" width="10" height="21" rx="1.5" fill="var(--bull)" />
+                <!-- Bullish -->
+                <line x1="192" y1="82" x2="192" y2="108" stroke="var(--bull)" />
+                <rect x="187" y="88" width="10" height="13" rx="1.5" fill="var(--bull)" />
+                <!-- Bearish -->
+                <line x1="216" y1="86" x2="216" y2="112" stroke="var(--bear)" />
+                <rect x="211" y="92" width="10" height="14" rx="1.5" fill="var(--bear)" />
+                <!-- Bullish breakout -->
+                <line x1="240" y1="68" x2="240" y2="106" stroke="var(--bull)" />
+                <rect x="235" y="76" width="10" height="24" rx="1.5" fill="var(--bull)" />
+                <!-- Bullish -->
+                <line x1="264" y1="58" x2="264" y2="86" stroke="var(--bull)" />
+                <rect x="259" y="64" width="10" height="16" rx="1.5" fill="var(--bull)" />
+                <!-- Bearish pullback -->
+                <line x1="288" y1="62" x2="288" y2="88" stroke="var(--bear)" />
+                <rect x="283" y="68" width="10" height="13" rx="1.5" fill="var(--bear)" />
+                <!-- Big accent candle -->
+                <line x1="312" y1="34" x2="312" y2="80" stroke="var(--accent)" />
+                <rect x="307" y="42" width="10" height="30" rx="1.5" fill="var(--accent)" />
+                <!-- Bullish follow -->
+                <line x1="336" y1="28" x2="336" y2="58" stroke="var(--bull)" />
+                <rect x="331" y="34" width="10" height="16" rx="1.5" fill="var(--bull)" />
+              </g>
+
+              <!-- Active signal pulse dot -->
+              <circle cx="336" cy="42" r="9" fill="var(--accent)" fill-opacity="0.22" />
+              <circle cx="336" cy="42" r="4" fill="var(--accent)" />
+            </svg>
+          </div>
+
+          <dl class="dossier-specs mono">
+            <div class="spec-row">
+              <dt>TRADER</dt>
+              <dd>Sumit Verma</dd>
+            </div>
+            <div class="spec-row">
+              <dt>AGE</dt>
+              <dd>21 Years</dd>
+            </div>
+            <div class="spec-row">
+              <dt>EXPERIENCE</dt>
+              <dd class="val-accent">4 Years Trading</dd>
+            </div>
+            <div class="spec-row">
+              <dt>EDUCATION</dt>
+              <dd>B.A. 3rd Year</dd>
+            </div>
+            <div class="spec-row">
+              <dt>COLLEGE</dt>
+              <dd>BSK College, Dhanbad</dd>
+            </div>
+            <div class="spec-row">
+              <dt>SKILLS</dt>
+              <dd>Word · Excel · Tally</dd>
+            </div>
+            <div class="spec-row">
+              <dt>INSTAGRAM</dt>
+              <dd>
+                <a
+                  href="https://www.instagram.com/fx.sum1t/?hl=en#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="val-bull underline-link"
+                >
+                  @fx.sum1t ↗
+                </a>
+              </dd>
+            </div>
+          </dl>
+
+          <div class="session-footer mono">
+            <div class="session-item">
+              <span class="s-label">DHANBAD (IST)</span>
+              <strong id="ist-clock">--:--:--</strong>
+            </div>
+            <div class="session-item right">
+              <span class="s-label">FX WINDOW</span>
+              <strong id="fx-session" class="val-bull">CHECKING...</strong>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Key Metrics Strip -->
+    <section class="metrics-strip" aria-label="Key highlights">
+      <div class="container metrics-grid reveal">
+        <div class="metric-box">
+          <span class="metric-val val-accent">04+</span>
+          <span class="metric-key mono">Years Experience</span>
+          <span class="metric-note">Active trading journey</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-val">21</span>
+          <span class="metric-key mono">Age</span>
+          <span class="metric-note">Focused early in life</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-val">BA III</span>
+          <span class="metric-key mono">BSK College</span>
+          <span class="metric-note">Dhanbad, Jharkhand</span>
+        </div>
+        <a
+          href="https://www.instagram.com/fx.sum1t/?hl=en#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="metric-box metric-link"
+        >
+          <span class="metric-val val-bull">@fx.sum1t</span>
+          <span class="metric-key mono">Instagram ↗</span>
+          <span class="metric-note">Direct updates &amp; connect</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Edge / About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow mono">// 01 · THE EDGE</p>
+          <h2>Built on screen time, not shortcuts</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-panel reveal">
+            <p class="lead-p">
+              I’m <strong>Sumit Verma</strong> — a 21-year-old independent trader
+              based in <strong>Dhanbad, Jharkhand</strong>, currently completing my
+              <strong>B.A. 3rd Year at BSK College, Dhanbad</strong>.
+            </p>
+            <p>
+              With <strong>4 years in the markets</strong>, my approach revolves around
+              respecting risk before thinking about reward. Starting young taught me
+              that survival, patience, and emotional control matter far more than
+              chasing flashy screenshots or noisy calls.
+            </p>
+            <p>
+              Alongside trading, I’ve also trained in practical computer and accounting
+              tools — <strong>MS Word, MS Excel, and Tally</strong> — which help keep
+              reports, records, and trade tracking structured and organized.
+            </p>
+
+            <div class="about-actions">
+              <a href="#calculator" class="btn btn-outline">Try Risk-Reward Tool</a>
+              <a href="tel:+919883722060" class="btn btn-ghost">Call +91 9883722060</a>
+            </div>
+          </div>
+
+          <div class="pillars-grid reveal">
+            <article class="pillar-card">
+              <span class="pillar-num mono">01</span>
+              <h3>Risk First</h3>
+              <p>Capital protection comes before every entry. Defined downside keeps you in the game.</p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-num mono">02</span>
+              <h3>Wait for Structure</h3>
+              <p>No forcing trades in choppy conditions. Clarity and patience beat constant activity.</p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-num mono">03</span>
+              <h3>Track &amp; Refine</h3>
+              <p>Reviewing wins, losses, and mindset keeps decisions objective over the long run.</p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-num mono">04</span>
+              <h3>Quiet Consistency</h3>
+              <p>Process over ego. Focused on compounding skill and discipline across market cycles.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Practical Skills Section (MS Word, MS Excel, Tally) -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow mono">// 02 · PRACTICAL SKILLS</p>
+          <h2>Office, spreadsheets &amp; accounting</h2>
+          <p class="section-desc">
+            Hands-on computer and accounting tools I have learned alongside trading and graduation.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-3">
+          <article class="skill-card reveal">
+            <div class="skill-icon word-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="8" y1="13" x2="16" y2="13"></line>
+                <line x1="8" y1="17" x2="14" y2="17"></line>
+              </svg>
+            </div>
+            <div class="skill-meta mono">DOCUMENTATION</div>
+            <h3>MS Word</h3>
+            <p>
+              Creating, editing, and formatting clean documents, notes, applications,
+              and structured reports with professional layout.
+            </p>
+            <ul class="chip-list mono">
+              <li>Formatting</li>
+              <li>Reports</li>
+              <li>Documentation</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon excel-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <line x1="3" y1="9" x2="21" y2="9"></line>
+                <line x1="3" y1="15" x2="21" y2="15"></line>
+                <line x1="9" y1="3" x2="9" y2="21"></line>
+                <line x1="15" y1="9" x2="15" y2="21"></line>
+              </svg>
+            </div>
+            <div class="skill-meta mono">DATA &amp; SHEETS</div>
+            <h3>MS Excel</h3>
+            <p>
+              Organizing data in spreadsheets, working with formulas and tables,
+              tracking budgets, and maintaining clean trade logs.
+            </p>
+            <ul class="chip-list mono">
+              <li>Spreadsheets</li>
+              <li>Formulas</li>
+              <li>Data Tracking</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon tally-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                <line x1="9" y1="7" x2="16" y2="7"></line>
+                <line x1="9" y1="11" x2="14" y2="11"></line>
+              </svg>
+            </div>
+            <div class="skill-meta mono">ACCOUNTING</div>
+            <h3>Tally</h3>
+            <p>
+              Managing accounting records, ledger entries, vouchers, and organized
+              financial bookkeeping workflows.
+            </p>
+            <ul class="chip-list mono">
+              <li>Ledgers</li>
+              <li>Vouchers</li>
+              <li>Accounts</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trading Desk Focus Cards -->
+    <section class="section" id="desk">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow mono">// 03 · TRADING DESK</p>
+          <h2>Core areas of trading focus</h2>
+          <p class="section-desc">
+            Key pillars behind a disciplined, repeatable market routine.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-3">
+          <article class="hud-card reveal">
+            <div class="hud-card-top mono">
+              <span>MODULE 01</span>
+              <span class="val-bull">ANALYSIS</span>
+            </div>
+            <h3>Market Structure</h3>
+            <p>
+              Studying directional bias, key supply &amp; demand zones, and clean
+              price action behavior across higher and lower timeframes.
+            </p>
+            <ul class="chip-list mono">
+              <li>Price Action</li>
+              <li>Key Levels</li>
+              <li>Multi-TF Bias</li>
+              <li>Momentum</li>
+            </ul>
+          </article>
+
+          <article class="hud-card reveal">
+            <div class="hud-card-top mono">
+              <span>MODULE 02</span>
+              <span class="val-accent">DEFENSE</span>
+            </div>
+            <h3>Risk Protocol</h3>
+            <p>
+              Structuring every setup around predefined risk limits, logical
+              invalidation points, and asymmetric risk-to-reward profiles.
+            </p>
+            <ul class="chip-list mono">
+              <li>Position Sizing</li>
+              <li>Stop Discipline</li>
+              <li>R:R Focus</li>
+              <li>Drawdown Control</li>
+            </ul>
+          </article>
+
+          <article class="hud-card reveal">
+            <div class="hud-card-top mono">
+              <span>MODULE 03</span>
+              <span class="val-ice">EXECUTION</span>
+            </div>
+            <h3>Psychology &amp; Routine</h3>
+            <p>
+              Staying composed under live volatility through pre-market planning,
+              selective execution, and honest post-session reviews.
+            </p>
+            <ul class="chip-list mono">
+              <li>Trade Planning</li>
+              <li>Emotional Control</li>
+              <li>Excel Journal</li>
+              <li>Consistency</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Risk-Reward & Position Size Calculator -->
+    <section class="section section-alt" id="calculator">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow mono">// 04 · INTERACTIVE TOOL</p>
+          <h2>Risk-Reward &amp; Position Calculator</h2>
+          <p class="section-desc">
+            A live utility built into the portfolio to check risk amount,
+            reward ratio, and unit sizing before any trade.
+          </p>
+        </div>
+
+        <div class="calc-shell reveal">
+          <div class="calc-inputs">
+            <div class="calc-field">
+              <label for="calc-balance" class="mono">ACCOUNT BALANCE ($)</label>
+              <input id="calc-balance" type="number" min="1" step="any" value="1000" />
+            </div>
+            <div class="calc-field">
+              <label for="calc-risk" class="mono">RISK PER TRADE (%)</label>
+              <input id="calc-risk" type="number" min="0.1" max="100" step="0.1" value="1" />
+            </div>
+            <div class="calc-field">
+              <label for="calc-entry" class="mono">ENTRY PRICE</label>
+              <input id="calc-entry" type="number" min="0" step="any" value="1.1000" />
+            </div>
+            <div class="calc-field">
+              <label for="calc-sl" class="mono">STOP LOSS (SL)</label>
+              <input id="calc-sl" type="number" min="0" step="any" value="1.0950" />
+            </div>
+            <div class="calc-field">
+              <label for="calc-tp" class="mono">TAKE PROFIT (TP)</label>
+              <input id="calc-tp" type="number" min="0" step="any" value="1.1150" />
+            </div>
+            <div class="calc-field calc-direction-wrap">
+              <span class="field-title mono">DETECTED BIAS</span>
+              <div id="calc-bias" class="bias-pill mono bias-long">LONG / BUY</div>
+            </div>
+          </div>
+
+          <div class="calc-output">
+            <div class="output-grid mono">
+              <div class="out-box">
+                <span class="out-label">RISK AMOUNT</span>
+                <strong id="out-risk-amt" class="val-bear">$10.00</strong>
+              </div>
+              <div class="out-box">
+                <span class="out-label">POTENTIAL REWARD</span>
+                <strong id="out-reward-amt" class="val-bull">$30.00</strong>
+              </div>
+              <div class="out-box">
+                <span class="out-label">RISK : REWARD</span>
+                <strong id="out-rr" class="val-accent">1 : 3.00</strong>
+              </div>
+              <div class="out-box">
+                <span class="out-label">POSITION UNITS</span>
+                <strong id="out-units">2,000</strong>
+              </div>
+            </div>
+
+            <div class="rr-visual">
+              <div class="rr-bar-labels mono">
+                <span class="val-bear" id="bar-sl-label">RISK · 25%</span>
+                <span class="val-bull" id="bar-tp-label">REWARD · 75%</span>
+              </div>
+              <div class="rr-bar" aria-hidden="true">
+                <div class="rr-sl" id="rr-sl-bar" style="width: 25%"></div>
+                <div class="rr-tp" id="rr-tp-bar" style="width: 75%"></div>
+              </div>
+            </div>
+
+            <p class="calc-note mono" id="calc-note">
+              Educational utility only — always double-check contract/lot size, spread, and leverage with your broker.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Execution Log / Journey -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow mono">// 05 · EXECUTION LOG</p>
+          <h2>Trading, skills &amp; academic timeline</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-date mono">4 YEARS → PRESENT</div>
+            <div class="timeline-card">
+              <div class="tl-head">
+                <h3>Independent Trader</h3>
+                <span class="tl-badge mono val-bull">ACTIVE</span>
+              </div>
+              <p class="timeline-org mono">Financial Markets · Dhanbad, Jharkhand</p>
+              <p>
+                Built 4 years of practical market experience starting at a young age —
+                learning through live sessions, risk discipline, drawdown management,
+                and continuous chart study.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-node node-accent" aria-hidden="true"></span>
+            <div class="timeline-date mono">CURRENT · 3RD YEAR</div>
+            <div class="timeline-card">
+              <div class="tl-head">
+                <h3>Bachelor of Arts (B.A.)</h3>
+                <span class="tl-badge mono val-accent">ONGOING</span>
+              </div>
+              <p class="timeline-org mono">BSK College, Dhanbad</p>
+              <p>
+                Currently pursuing B.A. 3rd Year graduation while actively balancing
+                studies alongside daily market preparation and trading execution.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-node node-ice" aria-hidden="true"></span>
+            <div class="timeline-date mono">PRACTICAL TRAINING</div>
+            <div class="timeline-card">
+              <div class="tl-head">
+                <h3>MS Word · MS Excel · Tally</h3>
+                <span class="tl-badge mono val-ice">SKILLED</span>
+              </div>
+              <p class="timeline-org mono">Office Productivity &amp; Accounting Basics</p>
+              <p>
+                Trained in professional document creation (MS Word), spreadsheet
+                management and formulas (MS Excel), and accounting records in Tally.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-node node-bull" aria-hidden="true"></span>
+            <div class="timeline-date mono">ONLINE PRESENCE</div>
+            <div class="timeline-card">
+              <div class="tl-head">
+                <h3>@fx.sum1t</h3>
+                <a
+                  href="https://www.instagram.com/fx.sum1t/?hl=en#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="tl-badge mono val-bull underline-link"
+                >
+                  INSTAGRAM ↗
+                </a>
+              </div>
+              <p class="timeline-org mono">Social Hub &amp; Direct Connect</p>
+              <p>
+                Follow or message directly on Instagram for trading-related
+                conversations, updates, and collaboration.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow mono">// 06 · DIRECT LINE</p>
+          <h2>Let’s connect</h2>
+          <p class="section-desc">
+            Reach out directly via Instagram, WhatsApp, phone, or email — or send a quick message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <div class="contact-tile">
+              <div class="tile-main">
+                <span class="tile-label mono">PHONE / WHATSAPP</span>
+                <a href="tel:+919883722060" class="tile-value mono">+91 9883722060</a>
+              </div>
+              <div class="tile-actions">
+                <button type="button" class="mini-btn mono" data-copy="9883722060">Copy</button>
+                <a
+                  href="https://wa.me/919883722060"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mini-btn mini-btn-accent mono"
+                >
+                  WhatsApp ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-tile">
+              <div class="tile-main">
+                <span class="tile-label mono">EMAIL</span>
+                <a href="mailto:sm4583797@gmail.com" class="tile-value mono">sm4583797@gmail.com</a>
+              </div>
+              <div class="tile-actions">
+                <button type="button" class="mini-btn mono" data-copy="sm4583797@gmail.com">Copy</button>
+                <a href="mailto:sm4583797@gmail.com" class="mini-btn mono">Mail ↗</a>
+              </div>
+            </div>
+
+            <div class="contact-tile">
+              <div class="tile-main">
+                <span class="tile-label mono">INSTAGRAM</span>
+                <a
+                  href="https://www.instagram.com/fx.sum1t/?hl=en#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="tile-value mono val-bull"
+                >
+                  @fx.sum1t
+                </a>
+              </div>
+              <div class="tile-actions">
+                <a
+                  href="https://www.instagram.com/fx.sum1t/?hl=en#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mini-btn mini-btn-accent mono"
+                >
+                  Open Profile ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-tile">
+              <div class="tile-main">
+                <span class="tile-label mono">LOCATION &amp; COLLEGE</span>
+                <span class="tile-value">BSK College, Dhanbad, Jharkhand</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form hud-card reveal" id="contact-form" novalidate>
+            <div class="hud-card-top mono">
+              <span>QUICK DISPATCH</span>
+              <span class="val-bull">READY</span>
+            </div>
+
+            <div class="field">
+              <label for="sender-name" class="mono">YOUR NAME</label>
+              <input id="sender-name" name="name" type="text" placeholder="Enter your name" required />
+            </div>
+
+            <div class="field">
+              <label for="sender-message" class="mono">MESSAGE</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                placeholder="Write a message for Sumit..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-buttons">
+              <button type="button" id="send-whatsapp" class="btn btn-primary">
+                Send via WhatsApp ↗
+              </button>
+              <button type="submit" class="btn btn-secondary">
+                Send via Email ↗
+              </button>
+            </div>
+
+            <p class="form-status mono" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p class="footer-brand mono"><strong>SUMIT VERMA</strong> · @fx.sum1t</p>
+        <p class="footer-disclaimer">
+          Personal trading portfolio · Chart visuals &amp; calculator are for showcase/educational purposes only, not financial advice.
+        </p>
+      </div>
+      <div class="footer-links mono">
+        <a href="https://www.instagram.com/fx.sum1t/?hl=en#" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/919883722060" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="mailto:sm4583797@gmail.com">Email</a>
+        <span>© <span id="year">2026</span></span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="site-credit mono">
+        Crafted by
+        <a
+          href="https://www.instagram.com/abhay.x.26/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="credit-link"
+          title="Open @abhay.x.26 on Instagram"
+        >
+          Abhay Kumar Verma <span class="credit-handle">(@abhay.x.26) ↗</span>
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
